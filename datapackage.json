@@ -1,0 +1,622 @@
+{
+  "name": "star-names",
+  "title": "Official Star Names List by Constellation and Language",
+  "description": "In 2016 two in three official star names came from Arabic; now it is one in three, as Chinese, Sumerian and Egyptian names join the list. Every star name adopted by the International Astronomical Union, with constellation, position, brightness, language and date.",
+  "keywords": [
+    "official star names",
+    "list of star names",
+    "IAU star names",
+    "Arabic star names",
+    "Chinese star names",
+    "star names by constellation",
+    "origin of star names",
+    "named stars",
+    "exoplanet host star names",
+    "astronomy"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0. The star names themselves are in the public domain. Credit: IAU Working Group on Star Names.",
+      "path": "https://exopla.net/star-names/modern-iau-star-names/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IAU Working Group on Star Names, IAU Catalog of Star Names",
+      "path": "https://exopla.net/star-names/modern-iau-star-names/"
+    },
+    {
+      "title": "IAU Working Group on Star Names, Naked Eye Catalog (used to check positions)",
+      "path": "https://exopla.net/star-names/database/naked-eye-catalog/"
+    },
+    {
+      "title": "IAU Working Group on Star Names, WGSN Faints (used to fill missing positions)",
+      "path": "https://exopla.net/star-names/database/wgsn-faints/"
+    },
+    {
+      "title": "IAU Working Group on Star Names, IAU-CSN text edition, 4 April 2022 (used to check positions)",
+      "path": "https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt"
+    },
+    {
+      "title": "IAU, Public Licensing Policy (CC BY 4.0)",
+      "path": "https://www.iau.org/Iau/Iau/Copyright.aspx"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "maxLagDays": 120,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "names": {
+          "key": "name",
+          "dateField": "date_adopted",
+          "minRows": 690
+        },
+        "names-by-year": {
+          "key": [
+            "year",
+            "chosen_by"
+          ],
+          "maxKeyLoss": 0
+        },
+        "names-by-language": {
+          "key": "language"
+        },
+        "corrections": {
+          "key": [
+            "name",
+            "field"
+          ],
+          "minRatio": 0.01,
+          "maxKeyLoss": 1
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "names",
+      "path": "data/names.csv",
+      "title": "Every star name adopted by the International Astronomical Union",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "name"
+        ],
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Official name, with accents where the list uses them.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "name_ascii",
+            "type": "string",
+            "description": "The name in plain letters without accents, for searching and older software.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "constellation",
+            "type": "string",
+            "description": "Constellation the star lies in, full Latin name."
+          },
+          {
+            "name": "constellation_code",
+            "type": "string",
+            "description": "Standard three-letter code for the constellation, such as Ori for Orion."
+          },
+          {
+            "name": "designation",
+            "type": "string",
+            "description": "Catalogue number or label for the star, such as HR 1790 (Bright Star Catalogue) or HD 209458 (Henry Draper Catalogue). Blank where the list gives none."
+          },
+          {
+            "name": "hipparcos_number",
+            "type": "string",
+            "description": "Number in the Hipparcos star catalogue. Blank for stars not in it."
+          },
+          {
+            "name": "bayer_flamsteed",
+            "type": "string",
+            "description": "Greek-letter or numbered name of the star, such as α Ori, as the list prints it. A final A or B marks one star of a double."
+          },
+          {
+            "name": "right_ascension_deg",
+            "type": "number",
+            "description": "Right ascension (the sky's version of longitude) in degrees from 0 to 360, for the year 2000 (J2000)."
+          },
+          {
+            "name": "declination_deg",
+            "type": "number",
+            "description": "Declination (the sky's version of latitude) in degrees from -90 to 90, for the year 2000 (J2000)."
+          },
+          {
+            "name": "magnitude",
+            "type": "number",
+            "description": "Brightness seen from Earth. Lower numbers are brighter; the naked eye reaches about 6.5."
+          },
+          {
+            "name": "magnitude_band",
+            "type": "string",
+            "description": "Kind of light the brightness was measured in: V is visible light, G is the Gaia satellite's wide band, H and K are infrared, X is as printed in the list. Blank where not stated."
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language the name comes from, tidied. Several languages are separated by a semicolon. Modern coinage covers fiction and recent inventions; Not stated covers unknown origins."
+          },
+          {
+            "name": "language_as_published",
+            "type": "string",
+            "description": "The language exactly as the list prints it."
+          },
+          {
+            "name": "chosen_by",
+            "type": "string",
+            "description": "Who chose the name: the IAU's naming group, or the public in one of its three NameExoWorlds contests.",
+            "constraints": {
+              "enum": [
+                "Working Group on Star Names",
+                "NameExoWorlds public contest"
+              ]
+            }
+          },
+          {
+            "name": "date_adopted",
+            "type": "date",
+            "description": "Date the name was adopted, as the list gives it."
+          }
+        ]
+      }
+    },
+    {
+      "name": "names-by-year",
+      "path": "data/names-by-year.csv",
+      "title": "Star names adopted each year, by who chose them",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "chosen_by"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of adoption."
+          },
+          {
+            "name": "chosen_by",
+            "type": "string",
+            "description": "Who chose the names.",
+            "constraints": {
+              "enum": [
+                "Working Group on Star Names",
+                "NameExoWorlds public contest"
+              ]
+            }
+          },
+          {
+            "name": "names",
+            "type": "integer",
+            "description": "Number of names adopted."
+          }
+        ]
+      }
+    },
+    {
+      "name": "names-by-language",
+      "path": "data/names-by-language.csv",
+      "title": "Star names by language of origin",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "language"
+        ],
+        "fields": [
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language the names come from. A name with two languages counts under both."
+          },
+          {
+            "name": "names",
+            "type": "integer",
+            "description": "Number of names, all years."
+          },
+          {
+            "name": "adopted_2015_to_2023",
+            "type": "integer",
+            "description": "Names adopted from 2015 to 2023."
+          },
+          {
+            "name": "adopted_since_2024",
+            "type": "integer",
+            "description": "Names adopted from 2024 on."
+          }
+        ]
+      }
+    },
+    {
+      "name": "corrections",
+      "path": "data/corrections.csv",
+      "title": "Values changed or filled in, with what the source printed",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "name",
+          "field"
+        ],
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Official star name."
+          },
+          {
+            "name": "field",
+            "type": "string",
+            "description": "What was changed: position, magnitude, designation or constellation."
+          },
+          {
+            "name": "published_value",
+            "type": "string",
+            "description": "The value in the source list. Positions are right ascension then declination in degrees. Blank where the list had none."
+          },
+          {
+            "name": "value_used",
+            "type": "string",
+            "description": "The value used in this dataset."
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Why it was changed."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "names-per-year",
+      "title": "Astronomers adopted 163 star names in 2026, the most since 2016",
+      "description": "Star names adopted each year by the International Astronomical Union (IAU). The 2019 jump came from a public contest in which countries named stars that have planets.",
+      "resources": [
+        "names-by-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.names)",
+            "as": "n"
+          },
+          {
+            "calculate": "datum.chosen_by == 'Working Group on Star Names' ? 'Chosen by the IAU naming group' : 'Chosen in public contests'",
+            "as": "group"
+          },
+          {
+            "calculate": "datum.chosen_by == 'Working Group on Star Names' ? 0 : 1",
+            "as": "ord"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "sum",
+                "field": "n",
+                "as": "total"
+              }
+            ],
+            "groupby": [
+              "yr"
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "n",
+                "type": "quantitative",
+                "stack": "zero",
+                "axis": {
+                  "title": "Star names adopted"
+                }
+              },
+              "color": {
+                "field": "group",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Chosen by the IAU naming group",
+                    "Chosen in public contests"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "order": {
+                "field": "ord",
+                "type": "quantitative"
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "group",
+                  "title": "How"
+                },
+                {
+                  "field": "n",
+                  "title": "Star names"
+                },
+                {
+                  "field": "total",
+                  "title": "All names that year"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.ord == 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -7,
+              "color": "#111827",
+              "fontSize": 12
+            },
+            "encoding": {
+              "y": {
+                "field": "total",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "total",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "ordinal",
+            "axis": {
+              "title": "Year",
+              "labelAngle": 0,
+              "format": "d"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "names-by-language",
+      "title": "Arabic gives a third of star names, but Chinese leads since 2024, by 66 to 26",
+      "description": "Official star names by language of origin, for the ten most common languages, split by when the name was adopted. English names are mostly astronomers' nicknames.",
+      "resources": [
+        "names-by-language"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": {
+              "field": "language",
+              "oneOf": [
+                "Arabic",
+                "Chinese",
+                "Latin",
+                "Greek",
+                "English",
+                "Sumerian",
+                "Sanskrit",
+                "Egyptian",
+                "Spanish",
+                "Akkadian"
+              ]
+            }
+          },
+          {
+            "fold": [
+              "adopted_2015_to_2023",
+              "adopted_since_2024"
+            ],
+            "as": [
+              "period",
+              "count"
+            ]
+          },
+          {
+            "calculate": "toNumber(datum.count)",
+            "as": "n"
+          },
+          {
+            "calculate": "toNumber(datum.names)",
+            "as": "total"
+          },
+          {
+            "calculate": "datum.period == 'adopted_since_2024' ? 'Adopted since 2024' : 'Adopted 2015 to 2023'",
+            "as": "when"
+          },
+          {
+            "calculate": "datum.period == 'adopted_since_2024' ? 0 : 1",
+            "as": "ord"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "x": {
+                "field": "n",
+                "type": "quantitative",
+                "stack": "zero",
+                "axis": {
+                  "title": "Star names",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "domainMax": 300,
+                  "nice": false
+                }
+              },
+              "color": {
+                "field": "when",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Adopted since 2024",
+                    "Adopted 2015 to 2023"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "order": {
+                "field": "ord",
+                "type": "quantitative"
+              },
+              "tooltip": [
+                {
+                  "field": "language",
+                  "title": "Language"
+                },
+                {
+                  "field": "when",
+                  "title": "When"
+                },
+                {
+                  "field": "n",
+                  "title": "Star names"
+                },
+                {
+                  "field": "total",
+                  "title": "All names in this language"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.ord == 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "color": "#111827",
+              "fontSize": 12
+            },
+            "encoding": {
+              "x": {
+                "field": "total",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "total",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.ord == 0 && datum.n >= 14"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "color": "#ffffff",
+              "fontSize": 12
+            },
+            "encoding": {
+              "x": {
+                "datum": 0,
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "n",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "language",
+            "type": "nominal",
+            "sort": [
+              "Arabic",
+              "Chinese",
+              "Latin",
+              "Greek",
+              "English",
+              "Sumerian",
+              "Sanskrit",
+              "Egyptian",
+              "Spanish",
+              "Akkadian"
+            ],
+            "axis": {
+              "title": null
+            }
+          }
+        }
+      }
+    }
+  ]
+}
