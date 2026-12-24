@@ -16,6 +16,10 @@ All files retrieved 23 December 2026 with the User-Agent `DataHub (+https://data
 - `IAU-CSN.txt` header: "All IAU-produced products (Images, Videos, Texts) are released under Creative Commons Attribution (i.e. free to use in all perpetuity, world-wide, as long as the source is mentioned)."
 - robots.txt: exopla.net allows all but one unrelated page; www.pas.rochester.edu has no restrictions.
 
+## Six dates corrected
+
+The live list prints the wrong adoption date for Copernicus, Tonatiuh, Markab, Yed Prior, Aljanah and Jishui. The dates used are those in the group's 2022 edition (`IAU-CSN.txt`) and in WGSN Bulletins 1 and 2 (https://www.pas.rochester.edu/~emamajek/WGSN/). The build stops if any other date differs between the list and the 2022 edition, except Mazaalai.
+
 ## One value from elsewhere
 
 The position of Matza (HIP 65426) is from the Hipparcos Catalogue (ESA 1997): the list leaves it blank and the group's faint-star table prints a wrong right ascension.

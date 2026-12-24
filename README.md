@@ -4,7 +4,7 @@ In 2016 two in three official star names came from Arabic. Now it is one in thre
 
 - **Chinese now leads the new names.** Since 2024 the list has gained 66 Chinese names and 26 Arabic ones. Sumerian added 16, Sanskrit 14 and ancient Egyptian 11, its first.
 - **2026 was the busiest year since 2016.** The IAU adopted 163 names, against 40 in 2025 and none in 2021.
-- **The public chose 147 of the names.** In three NameExoWorlds contests, countries named stars that have planets, in about 90 languages. Most of these stars are too faint to see without a telescope.
+- **The public chose 147 of the names.** In three NameExoWorlds contests, countries named stars that have planets, in about 90 languages. Most of these stars are too faint for the naked eye.
 - **The brightest star with no official name is Gamma Velorum**, in the southern constellation Vela. At magnitude 1.8 it is among the 40 brightest stars in the sky.
 
 Taurus has the most named stars, 33. Seven of the 88 constellations have none: Caelum, Horologium, Hydrus, Musca, Pictor, Pyxis and Telescopium.
@@ -23,6 +23,8 @@ For distance and colour, and for stars without names, see the [HYG catalogue of 
 
 - **Some positions in the source are wrong, and we repaired them.** For 18 stars, Mizar and Mira among them, the printed position is off by anything from 0.3 to 135 degrees. We used the group's other tables instead, and filled 21 blank positions, most of them to two decimals only.
 - **The date is when the IAU adopted the name, not its age.** Many names are centuries old.
+- **Six dates in the list are wrong, and we corrected them** from the group's own bulletins and 2022 edition: Copernicus, Tonatiuh, Markab, Yed Prior, Aljanah and Jishui. For Mazaalai we keep the list's 24 February 2020; the group's 2022 edition says 1 March.
+- **The brightness band is mostly ours.** The list states it for only 7 names. We filled in 667 from the group's other tables, nearly all of them V, visible light.
 - **Language is the list's own label, tidied.** `language_as_published` has the original. A name with two languages counts under both, and 11 names have no stated language.
 - **In a double star, a name usually belongs to one of the pair.** Izar and Pulcherrima are the two stars of Epsilon Boötis.
 

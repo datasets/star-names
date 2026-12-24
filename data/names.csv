@@ -2,6 +2,7 @@ name,name_ascii,constellation,constellation_code,designation,hipparcos_number,ba
 Ain,Ain,Taurus,Tau,HR 1409,20889,ε Tau,67.154168,19.180434,3.53,V,Arabic,Arabic,Working Group on Star Names,2015-12-15
 Cervantes,Cervantes,Ara,Ara,HR 6585,86796,μ Ara,266.036263,-51.834053,5.15,V,Spanish,Spanish,NameExoWorlds public contest,2015-12-15
 Chalawan,Chalawan,Ursa Major,UMa,HR 4277,53721,47 UMa,164.866553,40.430256,5.05,V,Thai,Thai,NameExoWorlds public contest,2015-12-15
+Copernicus,Copernicus,Cancer,Cnc,HR 3522,43587,55 Cnc,133.149212,28.33082,5.96,V,Latin,Latin,NameExoWorlds public contest,2015-12-15
 Edasich,Edasich,Draco,Dra,HR 5744,75458,ι Dra,231.232391,58.966066,3.29,V,Arabic,Arabic,Working Group on Star Names,2015-12-15
 Errai,Errai,Cepheus,Cep,HR 8974,116727,γ Cep,354.836655,77.632313,3.21,V,Arabic,Arabic,Working Group on Star Names,2015-12-15
 Fafnir,Fafnir,Draco,Dra,HR 6945,90344,42 Dra,276.496404,65.563481,4.82,V,Old Norse,Old Norse,NameExoWorlds public contest,2015-12-15
@@ -15,6 +16,7 @@ Ogma,Ogma,Hercules,Her,HD 149026,80838,,247.623409,38.347311,8.16,V,Celtic,Celti
 Pollux,Pollux,Gemini,Gem,HR 2990,37826,β Gem,116.328958,28.026199,1.14,V,Greek,Greek,Working Group on Star Names,2015-12-15
 Ran,Ran,Eridanus,Eri,HR 1084,16537,ε Eri,53.232685,-9.458261,3.73,V,Old Norse,Old Norse,NameExoWorlds public contest,2015-12-15
 Titawin,Titawin,Andromeda,And,HR 458,7513,υ And,24.19934,41.405459,4.10,V,Amazigh,Amazigh,NameExoWorlds public contest,2015-12-15
+Tonatiuh,Tonatiuh,Camelopardalis,Cam,HR 4609,58952,,181.312995,76.905735,5.80,V,Nahuatl,Aztec,NameExoWorlds public contest,2015-12-15
 Veritate,Veritate,Andromeda,And,HR 8930,116076,14 And,352.822556,39.236197,5.22,V,Latin,Latin,NameExoWorlds public contest,2015-12-15
 Achernar,Achernar,Eridanus,Eri,HR 472,7588,α Eri,24.428523,-57.236753,0.46,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Alcor,Alcor,Ursa Major,UMa,HR 5062,65477,80 UMa,201.306408,54.98796,4.01,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
@@ -23,7 +25,6 @@ Aldebaran,Aldebaran,Taurus,Tau,HR 1457,21421,α Tau,68.980163,16.509302,0.86,V,A
 Algenib,Algenib,Pegasus,Peg,HR 39,1067,γ Peg,3.308968,15.183598,2.84,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Algol,Algol,Perseus,Per,HR 936,14576,β Per,47.042219,40.955647,2.12,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Alioth,Alioth,Ursa Major,UMa,HR 4905,62956,ε UMa,193.50729,55.959823,1.77,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
-Aljanah,Aljanah,Cygnus,Cyg,HR 7949,102488,ε Cyg,311.552801,33.970328,2.48,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Alkaid,Alkaid,Ursa Major,UMa,HR 5191,67301,η UMa,206.885157,49.313267,1.86,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Alpheratz,Alpheratz,Andromeda,And,HR 15,677,α And,2.096916,29.090431,2.06,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Altair,Altair,Aquila,Aql,HR 7557,97649,α Aql,297.695827,8.868321,0.76,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
@@ -38,6 +39,7 @@ Castor,Castor,Gemini,Gem,HR 2891,36850,α Gem,113.649472,31.888282,1.58,V,Greek,
 Deneb,Deneb,Cygnus,Cyg,HR 7924,102098,α Cyg,310.35798,45.280339,1.25,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Denebola,Denebola,Leo,Leo,HR 4534,57632,β Leo,177.26491,14.572058,2.13,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Dubhe,Dubhe,Ursa Major,UMa,HR 4301,54061,α UMa,165.931662,61.750873,1.79,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
+Markab,Markab,Pegasus,Peg,HR 8781,113963,α Peg,346.190223,15.205267,2.48,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Megrez,Megrez,Ursa Major,UMa,HR 4660,59774,δ UMa,183.856499,57.032617,3.32,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Menkar,Menkar,Cetus,Cet,HR 911,14135,α Cet,45.569888,4.089739,2.53,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
 Merak,Merak,Ursa Major,UMa,HR 4295,53910,β UMa,165.460332,56.382434,2.37,V,Arabic,Arabic,Working Group on Star Names,2016-06-30
@@ -80,7 +82,6 @@ Atria,Atria,Triangulum Australe,TrA,HR 6217,82273,α TrA,252.166229,-69.027712,1
 Avior,Avior,Carina,Car,HR 3307,41037,ε Car,125.62848,-59.509484,1.86,V,English,English,Working Group on Star Names,2016-07-20
 Chara,Chara,Canes Venatici,CVn,HR 4785,61317,β CVn,188.435601,41.357478,4.25,V,Greek,Greek,Working Group on Star Names,2016-07-20
 Chertan,Chertan,Leo,Leo,HR 4359,54879,θ Leo,168.560024,15.429571,3.35,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
-Copernicus,Copernicus,Cancer,Cnc,HR 3522,43587,55 Cnc,133.149212,28.33082,5.96,V,Latin,Latin,NameExoWorlds public contest,2016-07-20
 Cor Caroli,Cor Caroli,Canes Venatici,CVn,HR 4915,63125,α2 CVn,194.00694,38.318376,2.88,V,Latin,Latin,Working Group on Star Names,2016-07-20
 Cursa,Cursa,Eridanus,Eri,HR 1666,23875,β Eri,76.962395,-5.086497,2.79,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
 Elnath,Elnath,Taurus,Tau,HR 1791,25428,β Tau,81.572971,28.607452,1.65,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
@@ -118,7 +119,6 @@ Sheratan,Sheratan,Aries,Ari,HR 553,8903,β Ari,28.660046,20.808031,2.65,V,Arabic
 Talitha,Talitha,Ursa Major,UMa,HR 3569,44127,ι UMa,134.801888,48.041826,3.13,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
 Tania Australis,Tania Australis,Ursa Major,UMa,HR 4069,50801,μ UMa,155.582199,41.499538,3.05,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
 Tania Borealis,Tania Borealis,Ursa Major,UMa,HR 4033,50372,λ UMa,154.27408,42.914414,3.45,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
-Tonatiuh,Tonatiuh,Camelopardalis,Cam,HR 4609,58952,,181.312995,76.905735,5.80,V,Nahuatl,Aztec,NameExoWorlds public contest,2016-07-20
 Vindemiatrix,Vindemiatrix,Virgo,Vir,HR 4932,63608,ε Vir,195.544154,10.959149,2.79,V,Latin,Latin,Working Group on Star Names,2016-07-20
 Wazn,Wazn,Columba,Col,HR 2040,27628,β Col,87.739968,-35.76831,3.12,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
 Wezen,Wezen,Canis Major,CMa,HR 2693,34444,δ CMa,107.09785,-26.3932,1.84,V,Arabic,Arabic,Working Group on Star Names,2016-07-20
@@ -221,11 +221,11 @@ Zibal,Zibal,Eridanus,Eri,HR 984,15197,ζ Eri,48.95844,-8.819732,4.80,V,Arabic,Ar
 Arkab Posterior,Arkab Posterior,Sagittarius,Sgr,HR 7343,95294,β2 Sgr,290.80474,-44.799779,4.27,V,Arabic,Arabic,Working Group on Star Names,2016-10-05
 Arkab Prior,Arkab Prior,Sagittarius,Sgr,HR 7337,95241,β1 Sgr,290.65958,-44.458958,4.01,V,Arabic,Arabic,Working Group on Star Names,2016-10-05
 Yed Posterior,Yed Posterior,Ophiuchus,Oph,HR 6075,79882,ε Oph,244.580376,-4.692513,3.23,V,Arabic,Arabic,Working Group on Star Names,2016-10-05
+Yed Prior,Yed Prior,Ophiuchus,Oph,HR 6056,79593,δ Oph,243.586413,-3.694326,2.75,V,Arabic,Arabic,Working Group on Star Names,2016-10-05
 Asellus Australis,Asellus Australis,Cancer,Cnc,HR 3461,42911,δ Cnc,131.171247,18.154308,3.94,V,Latin,Latin,Working Group on Star Names,2016-11-06
 Asellus Borealis,Asellus Borealis,Cancer,Cnc,HR 3449,42806,γ Cnc,130.821446,21.468499,4.65,V,Latin,Latin,Working Group on Star Names,2016-11-06
 Gienah,Gienah,Corvus,Crv,HR 4662,59803,γ Crv,183.951545,-17.54193,2.58,V,Arabic,Arabic,Working Group on Star Names,2016-11-06
 Rigil Kentaurus,Rigil Kentaurus,Centaurus,Cen,HR 5459,71683,α Cen,219.902058,-60.83397,-0.10,V,Arabic,Arabic,Working Group on Star Names,2016-11-06
-Yed Prior,Yed Prior,Ophiuchus,Oph,HR 6056,79593,δ Oph,243.586413,-3.694326,2.75,V,Arabic,Arabic,Working Group on Star Names,2016-11-06
 Almaaz,Almaaz,Auriga,Aur,HR 1605,23416,ε Aur,75.492227,43.82331,2.99,V,Arabic,Arabic,Working Group on Star Names,2017-02-01
 Alniyat,Alniyat,Scorpius,Sco,HR 6084,80112,σ Sco,245.297149,-25.592792,2.89,V,Arabic,Arabic,Working Group on Star Names,2017-02-01
 Alrakis,Alrakis,Draco,Dra,* mu. Dra,83608,μ Dra,256.333807,54.470078,4.91,V,Arabic,Arabic,Working Group on Star Names,2017-02-01
@@ -239,6 +239,7 @@ Kaffaljidhma,Kaffaljidhma,Cetus,Cet,HR 804,12706,γ Cet,40.824884,3.235816,3.47,
 Marsic,Marsic,Hercules,Her,* kap Her,79043,κ Her,242.018857,17.046978,4.99,V,Arabic,Arabic,Working Group on Star Names,2017-02-01
 Tejat,Tejat,Gemini,Gem,HR 2286,30343,μ Gem,95.740112,22.513583,2.87,V,Arabic,Arabic,Working Group on Star Names,2017-02-01
 Theemin,Theemin,Eridanus,Eri,HR 1464,21393,υ2 Eri,68.887658,-30.562342,3.82,V,Arabic,Arabic,Working Group on Star Names,2017-02-01
+Aljanah,Aljanah,Cygnus,Cyg,HR 7949,102488,ε Cyg,311.552801,33.970328,2.48,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
 Alsafi,Alsafi,Draco,Dra,HR 7462,96100,σ Dra,293.089959,69.661177,4.68,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
 Alsciaukat,Alsciaukat,Lynx,Lyn,HR 3275,41075,31 Lyn,125.708789,43.188131,4.25,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
 Alshat,Alshat,Capricornus,Cap,HR 7773,100310,ν Cap,305.165899,-12.759081,4.76,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
@@ -253,9 +254,9 @@ Fuyue,Fuyue,Scorpius,Sco,HR 6630,87261,G Sco,267.464504,-37.043276,3.21,V,Chines
 Haedus,Haedus,Auriga,Aur,HR 1641,23767,η Aur,76.628726,41.234476,3.18,V,Latin,Latin,Working Group on Star Names,2017-06-30
 Hassaleh,Hassaleh,Auriga,Aur,HR 1577,23015,ι Aur,74.248417,33.166094,2.69,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
 Jabbah,Jabbah,Scorpius,Sco,HR 6027,79374,ν Sco,242.998891,-19.460691,4.35,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
+Jishui,Jishui,Gemini,Gem,HR 2930,37265,ο Gem,114.791394,34.584306,4.90,V,Chinese,Chinese,Working Group on Star Names,2017-06-30
 Kang,Kang,Virgo,Vir,HR 5315,69427,κ Vir,213.223937,-10.273703,4.21,V,Chinese,Chinese,Working Group on Star Names,2017-06-30
 Mahasim,Mahasim,Auriga,Aur,HR 2095,28380,θ Aur,89.930292,37.212585,2.62,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
-Markab,Markab,Pegasus,Peg,HR 8781,113963,α Peg,346.190223,15.205267,2.48,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
 Minelauva,Minelauva,Virgo,Vir,HR 4910,63090,δ Vir,193.900869,3.397469,3.38,V,Arabic,Arabic,Working Group on Star Names,2017-06-30
 Praecipua,Praecipua,Leo Minor,LMi,HR 4247,53229,46 LMi,163.327871,34.214892,3.83,V,Latin,Latin,Working Group on Star Names,2017-06-30
 Revati,Revati,Pisces,Psc,HR 361,5737,ζ Psc,18.432858,7.57536,5.19,V,Sanskrit,Sanskrit,Working Group on Star Names,2017-06-30
@@ -383,7 +384,6 @@ Inquill,Inquill,Ara,Ara,HD 156411,84787,,259.964168,-48.54932,6.67,V,Modern coin
 Intan,Intan,Fornax,For,HD 20868,15578,,50.177891,-33.730104,9.92,V,Malay,Bahasa Melyu,NameExoWorlds public contest,2019-12-17
 Irena,Irena,Hercules,Her,WASP-38,,,243.959855,10.032579,9.41,V,Greek,Greek,NameExoWorlds public contest,2019-12-17
 Itonda,Itonda,Grus,Gru,HD 208487,108375,,329.332698,-37.763624,7.47,V,Myene,Myene,NameExoWorlds public contest,2019-12-17
-Jishui,Jishui,Gemini,Gem,HR 2930,37265,ο Gem,114.791394,34.584306,4.90,V,Chinese,Chinese,Working Group on Star Names,2019-12-17
 Kalausi,Kalausi,Vela,Vel,HD 83443,47202,,144.299282,-43.272204,8.23,V,Dholuo,Dholuo,NameExoWorlds public contest,2019-12-17
 Kamuy,Kamuy,Corona Borealis,CrB,HD 145457,79219,,242.51631,26.742748,6.57,V,Ainu,Ainu,NameExoWorlds public contest,2019-12-17
 Karaka,Karaka,Apus,Aps,HD 137388,76351,,233.916337,-80.204594,8.71,V,Māori,Māori,NameExoWorlds public contest,2019-12-17
@@ -463,7 +463,7 @@ Kaewkosin,Kaewkosin,Cancer,Cnc,GJ 3470,,,119.77,15.39,,,Thai,Thai,NameExoWorlds 
 Komondor,Komondor,Canes Venatici,CVn,HAT-P-12,,,209.39,43.49,12.84,V,Hungarian,Hungarian,NameExoWorlds public contest,2023-08-01
 Kosjenka,Kosjenka,Columba,Col,WASP-63,,,94.34,-38.32,11.15,V,Croatian,Croatian,NameExoWorlds public contest,2023-08-01
 Maru,Maru,Volans,Vol,WD 0806-661,,,121.72,-66.3,13.70,V,Korean,Korean,NameExoWorlds public contest,2023-08-01
-Matza,Matza,Centaurus,Cen,HIP 65426,65426,,201.15045,-51.504458,7.01,V,Zoque,Zoque,NameExoWorlds public contest,2023-08-01
+Matza,Matza,Centaurus,Cen,HIP 65426,65426,,201.150407,-51.504458,7.01,V,Zoque,Zoque,NameExoWorlds public contest,2023-08-01
 Noquisi,Noquisi,Leo,Leo,GJ 436,57087,,175.55,26.71,10.61,V,Cherokee,Cherokee,NameExoWorlds public contest,2023-08-01
 Orkaria,Orkaria,Ophiuchus,Oph,GJ 1214,,,258.83,4.96,14.71,V,Maa,Maa,NameExoWorlds public contest,2023-08-01
 Uúba,Uuba,Sculptor,Scl,LTT 9779,117883,,358.67,-37.63,9.76,V,U'wa,"Lenguistica U’wa language, also known as Tunebo.",NameExoWorlds public contest,2023-08-01

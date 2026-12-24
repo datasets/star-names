@@ -148,7 +148,7 @@
           {
             "name": "magnitude_band",
             "type": "string",
-            "description": "Kind of light the brightness was measured in: V is visible light, G is the Gaia satellite's wide band, H and K are infrared, X is as printed in the list. Blank where not stated."
+            "description": "Kind of light the brightness was measured in: V is visible light, G is the Gaia satellite's wide band, H and K are infrared, X is as printed in the list. The list prints it for only 7 names; the rest are filled in from the group's other tables. Blank where not known."
           },
           {
             "name": "language",
@@ -174,7 +174,7 @@
           {
             "name": "date_adopted",
             "type": "date",
-            "description": "Date the name was adopted, as the list gives it."
+            "description": "Date the name was adopted, as the list gives it, except six dates corrected from the group's bulletins and 2022 edition (see corrections.csv)."
           }
         ]
       }
@@ -269,7 +269,7 @@
           {
             "name": "field",
             "type": "string",
-            "description": "What was changed: position, magnitude, designation or constellation."
+            "description": "What was changed: position, magnitude, designation, constellation or date_adopted."
           },
           {
             "name": "published_value",

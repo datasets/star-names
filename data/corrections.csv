@@ -4,6 +4,7 @@ Aiolos,position,,164.26 -68.67,blank in the list; taken from the group's other t
 Alhut,designation,HR 239,HR 269,number belonged to another star; the Hipparcos number and Greek-letter name agree on this one
 Alhut,magnitude,6.238,3.87,brightness belonged to another star or was mistyped
 Alhut,position,135.5266193 -39.4021425,14.18837115 38.49933427,position belonged to another star or was mistyped
+Aljanah,date_adopted,2016-06-30,2017-06-30,"date differs from the group's bulletin and its 2022 edition, which are used here"
 Alkalurops,position,225.408175 37.3771556,231.122618 37.377169,right ascension converted wrongly from hours to degrees
 Alrakis,position,255.088923 54.4700278,256.333807 54.470078,right ascension converted wrongly from hours to degrees
 Alrescha,magnitude,2.763811289,4.11,brightness belonged to another star or was mistyped
@@ -18,6 +19,7 @@ Añañuca,position,,146.12 -45.78,blank in the list; taken from the group's othe
 Batsũ̀,magnitude,,15.26,blank in the list; taken from the group's other tables
 Batsũ̀,position,,340.49 -69.17,blank in the list; taken from the group's other tables
 Chalawan,position,150.991104 40.4302558,164.866553 40.430256,right ascension converted wrongly from hours to degrees
+Copernicus,date_adopted,2016-07-20,2015-12-15,"date differs from the group's bulletin and its 2022 edition, which are used here"
 Copernicus,position,120.876614 28.3308208,133.149212 28.33082,right ascension converted wrongly from hours to degrees
 Danfeng,magnitude,,11.02,blank in the list; taken from the group's other tables
 Danfeng,position,,350.03 -60.07,blank in the list; taken from the group's other tables
@@ -33,12 +35,14 @@ Gnomon,magnitude,,12.49,blank in the list; taken from the group's other tables
 Gnomon,position,,154.91 -9.81,blank in the list; taken from the group's other tables
 Guahayona,magnitude,,11.76,blank in the list; taken from the group's other tables
 Guahayona,position,,213.16 4.06,blank in the list; taken from the group's other tables
+Jishui,date_adopted,2019-12-17,2017-06-30,"date differs from the group's bulletin and its 2022 edition, which are used here"
 Kaewkosin,position,,119.77 15.39,blank in the list; taken from the group's other tables
 Komondor,magnitude,,12.84,blank in the list; taken from the group's other tables
 Komondor,position,,209.39 43.49,blank in the list; taken from the group's other tables
 Kosjenka,magnitude,,11.15,blank in the list; taken from the group's other tables
 Kosjenka,position,,94.34 -38.32,blank in the list; taken from the group's other tables
 Lich,position,,195.012701 12.682417,blank in the list; taken from the group's other tables
+Markab,date_adopted,2017-06-30,2016-06-30,"date differs from the group's bulletin and its 2022 edition, which are used here"
 Maru,magnitude,,13.7,blank in the list; taken from the group's other tables
 Maru,position,,121.72 -66.3,blank in the list; taken from the group's other tables
 Matza,magnitude,,7.01,blank in the list; taken from the group's other tables
@@ -52,6 +56,7 @@ Orkaria,magnitude,,14.71,blank in the list; taken from the group's other tables
 Orkaria,position,,258.83 4.96,blank in the list; taken from the group's other tables
 Rasalgethi,position,255.244128 14.3903333,258.66191 14.390333,right ascension converted wrongly from hours to degrees
 Tegmine,position,120.203536 17.6477778,123.053168 17.647801,right ascension converted wrongly from hours to degrees
+Tonatiuh,date_adopted,2016-07-20,2015-12-15,"date differs from the group's bulletin and its 2022 edition, which are used here"
 Tonatiuh,position,180.087533 76.9057341,181.312995 76.905735,right ascension converted wrongly from hours to degrees
 Uúba,magnitude,,9.76,blank in the list; taken from the group's other tables
 Uúba,position,,358.67 -37.63,blank in the list; taken from the group's other tables
@@ -60,6 +65,7 @@ Wattle,magnitude,,12.31,blank in the list; taken from the group's other tables
 Wattle,position,,148.42 -45.66,blank in the list; taken from the group's other tables
 Wouri,magnitude,,9.87,blank in the list; taken from the group's other tables
 Wouri,position,,315.03 -5.09,blank in the list; taken from the group's other tables
+Yed Prior,date_adopted,2016-11-06,2016-10-05,"date differs from the group's bulletin and its 2022 edition, which are used here"
 Yujing,constellation,Ori,Eri,the star lies in the neighbouring constellation
 Zembra,magnitude,,12.47,blank in the list; taken from the group's other tables
 Zembra,position,,339.03 -17.0,blank in the list; taken from the group's other tables

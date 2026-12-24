@@ -67,8 +67,14 @@ CONTEST = "NameExoWorlds public contest"
 GROUP = "Working Group on Star Names"
 
 # HIP 65426: both the live table (blank) and WGSN Faints (195.41) lack a sound value.
-# Position from the Hipparcos Catalogue (ESA 1997), 13h24m36.1s.
-MANUAL = {"Matza": (201.15045, -51.504458, "right ascension from the Hipparcos Catalogue; blank in the list")}
+# Position from the Hipparcos Catalogue (ESA 1997).
+MANUAL = {"Matza": (201.150407, -51.504458, "right ascension from the Hipparcos Catalogue; blank in the list")}
+
+# Adoption dates the live table prints wrongly. The right ones are in the group's bulletins 1 and 2 and its 2022 text edition.
+DATES = {"Copernicus": ("2016-07-20", "2015-12-15"), "Tonatiuh": ("2016-07-20", "2015-12-15"),
+         "Markab": ("2017-06-30", "2016-06-30"), "Yed Prior": ("2016-11-06", "2016-10-05"),
+         "Aljanah": ("2016-06-30", "2017-06-30"), "Jishui": ("2019-12-17", "2017-06-30")}
+DATE_WHY = "date differs from the group's bulletin and its 2022 edition, which are used here"
 
 
 def page(name):
@@ -128,9 +134,9 @@ def plain(s):
 def text_edition():
     out = {}
     for line in (ROOT / "archive" / "IAU-CSN.txt").read_text(encoding="utf-8").splitlines():
-        m = re.search(r"\s(\S+)\s+(\S+)\s+\S+\s+\S+\s+(\d+\.\d+)\s+(-?\d+\.\d+)\s+\d{4}-\d\d-\d\d", line)
+        m = re.search(r"\s(\S+)\s+(\S+)\s+\S+\s+\S+\s+(\d+\.\d+)\s+(-?\d+\.\d+)\s+(\d{4}-\d\d-\d\d)", line)
         if m and line[0] not in "#$":
-            out[line[:18].strip()] = {"mag": m[1], "band": m[2], "pos": (float(m[3]), float(m[4]))}
+            out[line[:18].strip()] = {"mag": m[1], "band": m[2], "pos": (float(m[3]), float(m[4])), "date": m[5]}
     assert len(out) == 451, len(out)
     return out
 
@@ -223,6 +229,10 @@ def main():
         ref_text = x["Reference"]
         contest = "NameExoWorlds" in ref_text or ref_text.startswith("NEWC") or (date == "2019-12-17" and name != "Jishui")
         assert not (contest and name == "Jishui")
+        # Repaired only while the list still prints the wrong date
+        if name in DATES and date == DATES[name][0]:
+            fix("date_adopted", date, DATES[name][1], DATE_WHY)
+            date = DATES[name][1]
         rows.append({
             "name": name, "name_ascii": ascii_name, "constellation": CONSTELLATIONS[code], "constellation_code": code,
             "designation": designation, "hipparcos_number": x["HIP"], "bayer_flamsteed": x["Bayer ID"],
@@ -241,6 +251,11 @@ def main():
     assert len({f["name"] for f in fixes if f["field"] == "position"}) < 60, "too many repairs: has the source changed?"
     missing = set(old) - {r["name_ascii"] for r in rows}
     assert not missing, f"names in the 2022 edition no longer listed: {missing}"
+
+    # Mazaalai is the one name where the list (24 February 2020) and the 2022 edition (1 March 2020) still differ
+    differ = {r["name"] for r in rows if r["name_ascii"] in old and old[r["name_ascii"]]["date"] != r["date_adopted"]}
+    print("dates that differ from the 2022 edition:", sorted(differ))
+    assert differ <= {"Mazaalai"}, differ
 
     # Counts per year, every year present, and per language
     years = range(2015, int(rows[-1]["date_adopted"][:4]) + 1)
