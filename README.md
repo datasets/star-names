@@ -2,7 +2,7 @@ In 2016 two in three official star names came from Arabic. Now it is one in thre
 
 ## What stands out
 
-- **Chinese now leads the new names.** Since 2024 the list has gained 66 Chinese names and 26 Arabic ones. Sumerian added 16, Sanskrit 14 and ancient Egyptian 11, its first.
+- **Chinese now leads the new names.** Since 2024 the list has gained 66 Chinese names and 26 Arabic ones. Latin added 18, Sumerian 16, English 15, Sanskrit 14 and ancient Egyptian 11, its first.
 - **2026 was the busiest year since 2016.** The IAU adopted 164 names, against 40 in 2025 and none in 2021.
 - **The public chose 147 of the names.** In three NameExoWorlds contests, countries named stars that have planets, in about 90 languages. Most of these stars are too faint for the naked eye.
 - **The brightest star with no official name is Gamma Velorum**, in the southern constellation Vela. At magnitude 1.8 it is among the 40 brightest stars in the sky.

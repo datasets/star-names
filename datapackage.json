@@ -148,7 +148,7 @@
           {
             "name": "magnitude_band",
             "type": "string",
-            "description": "Kind of light the brightness was measured in: V is visible light, G is the Gaia satellite's wide band, H and K are infrared, X is as printed in the list. The list prints it for only 7 names; the rest are filled in from the group's other tables. Blank where not known."
+            "description": "Kind of light the brightness was measured in: V is visible light, G is the Gaia satellite's wide band, H and K are infrared, X is as printed in the list. The list prints it for only 8 names; the rest are filled in from the group's other tables. Blank where not known."
           },
           {
             "name": "language",
