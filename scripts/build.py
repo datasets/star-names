@@ -203,7 +203,9 @@ def main():
 
         mag, band = num(x["mag"]), x["band"]
         ref_mag = num(ref["Vmag"]) if ref else num(faint.get("Vmag"))
-        if mag is not None and ref and ref_mag is not None and abs(mag - ref_mag) > 0.5:
+        # Where the 2022 edition agrees with the list, the list is right: Acrux is 1.33, its pair together 0.76
+        backed = mag is not None and ascii_name in old and num(old[ascii_name]["mag"]) is not None and abs(num(old[ascii_name]["mag"]) - mag) < 0.02
+        if mag is not None and not backed and ref and ref_mag is not None and abs(mag - ref_mag) > 0.5:
             fix("magnitude", x["mag"], ref["Vmag"], "brightness belonged to another star or was mistyped")
             mag = ref_mag
         elif mag is None and ref_mag:   # the faint table prints 0.00 where it has no value
@@ -227,7 +229,7 @@ def main():
         # Names chosen by the public: 2015, 2019 and 2022 contests. Every name dated 2019-12-17 is from the second
         # contest except Jishui, which already stood in the 2017 list.
         ref_text = x["Reference"]
-        contest = "NameExoWorlds" in ref_text or ref_text.startswith("NEWC") or (date == "2019-12-17" and name != "Jishui")
+        contest = "NameExoWorlds" in ref_text or "NEWC" in ref_text or (date == "2019-12-17" and name != "Jishui")
         assert not (contest and name == "Jishui")
         # Repaired only while the list still prints the wrong date
         if name in DATES and date == DATES[name][0]:
